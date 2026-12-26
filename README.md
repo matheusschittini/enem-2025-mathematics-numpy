@@ -45,7 +45,3 @@ Os resultados possuem caráter descritivo e não devem ser interpretados como ev
 Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP). Microdados do ENEM 2025.
 
 [Acessar portal de microdados do INEP](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados)
-
-## Autor
-
-Matheus Schittini
